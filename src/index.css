@@ -1,0 +1,127 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  position: relative;
+  color: #fff;
+}
+
+/* Background blur */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/src/assets/baru1.jpg") center/cover no-repeat;
+  filter: blur(10px);         /* nilai blur, bisa kamu adjust */
+  z-index: -1;               /* supaya tetap di belakang konten */
+  transform: scale(1.1);     /* mencegah edge blur terlihat */
+}
+
+/* Dark Theme */
+body {
+  background-color: #0d0f12;
+  color: #e5e5e5;
+  font-family: system-ui, sans-serif;
+}
+
+/* Section */
+section {
+  padding: 1rem 1rem;  /* DULUNYA 4rem — ini lebih rapat */
+  max-width: 1200px;
+  margin: 0 auto 1rem auto;  /* Ada gap antar section tapi tidak jauh */
+}
+
+/* Card Dark */
+.card-dark {
+  background-color: #1b1e23;
+  border: none;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+/* Title */
+h1, h2, h3 {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Accent Color */
+.accent {
+  color: #4cc9f0;
+}
+
+a {
+  color: #4cc9f0;
+}
+a:hover {
+  opacity: 0.8;
+}
+
+ul li {
+  list-style: square;
+}
+
+/* ANIMASI FADE + SLIDE UP */
+.skill-anim {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.skill-anim.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.skill-anim:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* Custom Swiper Buttons TANPA KOTAK */
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+  position: absolute;
+  top: 45%;
+  z-index: 10;
+  font-size: 1.5rem; /* bisa kamu kecil/besarkan */
+  color: #858a8b;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.2s;
+  background: none !important;   /* kotak hilang */
+  padding: 0;                    /* tidak ada padding */
+  border-radius: 0;              /* tidak ada bentuk kotak */
+}
+
+/* Hover effect halus */
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+  color: #bbc1c4; /* glow ringan */
+  transform: scale(1.2);
+}
+
+/* Posisi panah kiri */
+.swiper-button-prev-custom {
+  left: 5px; /* bisa kamu sesuaikan */
+}
+
+/* Posisi panah kanan */
+.swiper-button-next-custom {
+  right: 5px;
+}
+
+.no-style-link {
+  text-decoration: none;
+  color: inherit;
+}
