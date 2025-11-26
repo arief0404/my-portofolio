@@ -1,6 +1,6 @@
 import React from "react";
 
-const Education = () => {
+const Edu = () => {
   const schools = [
     {
       level: "Bachelor's Degree",
@@ -46,4 +46,4 @@ const Education = () => {
   );
 };
 
-export default Education;
+export default Edu;

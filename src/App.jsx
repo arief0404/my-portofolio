@@ -5,8 +5,8 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import Portfolio from "./components/Portfolio";
 import Contact from "./components/Contact";
-import Education from "./components/Education";
 import Skills from "./components/Skills";
+import Edu from "./components/Edu";
 
 import ProjectDetail from "./pages/ProjectDetail"; // ← Tambahkan ini
 
@@ -32,7 +32,7 @@ function HomePage() {
     <>
       <Hero />
       <About />
-      <Education />
+      <Edu />
       <Skills />
       <Portfolio />
       <Contact />
